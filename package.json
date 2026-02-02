@@ -1,0 +1,23 @@
+{
+  "name": "qa-automation-assessment",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test-runner.js",
+    "test:headed": "playwright test --headed",
+    "test:web": "playwright test web-testing/test-script.js --headed",
+    "test:api": "playwright test api-testing/api-tests.js --headed",
+    "test:debug": "playwright test --debug",
+    "test:all": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0"
+    
+  },
+  
+  "volta": {
+    "node": "20.11.0",
+    "yarn": "1.22.19"
+  }
+}
