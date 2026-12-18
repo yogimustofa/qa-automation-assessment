@@ -1,23 +1,3 @@
-QA AUTOMATION ASSESSMENT
-=========================
-
-COMPREHENSIVE TEST AUTOMATION PROJECT
-
-Candidate: Muhammad Yogi Mustofa
-Position: Quality Assurance Engineer
-Company: OCX
-Submission Date: February 2, 2026
-
-================================================================================
-EXECUTIVE SUMMARY
-================================================================================
-
-This assessment demonstrates comprehensive QA automation skills across web and 
-API testing platforms, utilizing modern testing frameworks and AI-assisted 
-development tools.
-
-WHAT WAS TESTED
----------------
 1. Web Application Testing - DemoBlaze E-Commerce Platform (folder web testing) - completed
 2. API/Backend Testing - JSONPlaceholder REST API (folder API testing) - completed
 3. Mobile Application Testing - Not completed due to time constraints
