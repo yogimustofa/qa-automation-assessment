@@ -54,9 +54,7 @@ Technical Coverage:
 - Screenshot and video recording: YES
 - HTML reporting: YES
 
-================================================================================
 PROJECT STRUCTURE
-================================================================================
 
 qa-automation-assessment/
 ├── README.md                      (This file - Main documentation)
@@ -77,9 +75,7 @@ qa-automation-assessment/
 │   └── documentation.md          (API testing documentation)
 └── node_modules/                 (Dependencies - not included)
 
-================================================================================
 TECHNOLOGY STACK
-================================================================================
 
 CORE TESTING FRAMEWORK
 - Playwright v1.41.0 - Modern end-to-end testing framework
@@ -105,9 +101,7 @@ VERSION CONTROL & CI/CD READY
 - GitHub Actions compatible - Ready for CI/CD integration
 - HTML Reports - Built-in test reporting
 
-================================================================================
 INSTALLATION & SETUP
-================================================================================
 
 PREREQUISITES
 -------------
